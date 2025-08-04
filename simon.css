@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(-45deg, #ff0000, #0000ff, #00ff00, #ffff00);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Animated gradient keyframes */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  text-align: center;
+  max-width: 600px;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+  z-index: 2;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 10px white;
+}
+.titles{
+    font-size: 3rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 10px white;
+  text-decoration: underline;
+}
+
+
+.instructions {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.start-btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  font-size: 1.2rem;
+  background-color: #ffffff;
+  color: #111;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 0 10px #fff, 0 0 20px #fff;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #eeeeee;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #fff;
+}
+
+/* Glowing orbs */
+.orb {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.6;
+  animation: float 10s ease-in-out infinite alternate;
+}
+
+.orb.red { background: red; top: 10%; left: 10%; animation-delay: 0s; }
+.orb.blue { background: blue; top: 20%; right: 15%; animation-delay: 2s; }
+.orb.green { background: limegreen; bottom: 20%; left: 15%; animation-delay: 4s; }
+.orb.yellow { background: yellow; bottom: 10%; right: 10%; animation-delay: 6s; }
+
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(-30px) scale(1.05); }
+}
+

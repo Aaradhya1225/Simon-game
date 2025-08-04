@@ -1,0 +1,51 @@
+body {
+  text-align: center;
+  background: linear-gradient(90deg,rgba(120, 37, 37, 1) 0%, rgba(112, 9, 121, 1) 60%, rgba(0, 212, 255, 1) 100%);
+}
+
+#level-title {
+  
+  font-size: 3rem;
+  margin:  5%;
+  color: #151216;
+}
+
+.container {
+  display: block;
+  width: 50%;
+  margin: auto;
+
+}
+
+.btn {
+  margin: 25px;
+  display: inline-block;
+  height: 200px;
+  width: 200px;
+ border-radius: 10px;
+ 
+}
+
+.game-over {
+  background-color: red;
+  opacity: 100;
+}
+
+.red {
+  background-image: url("images/redshinchan.jpg");}
+
+.green {
+   background-image: url("images/greenshinchan.jpg");
+}
+
+.blue {
+   background-image: url("images/bluesinchan.jpg");
+}
+
+.yellow {
+   background-image: url("images/yellow shinchan.jpg");}
+
+.pressed {
+  box-shadow: 0 0 20px rgb(71, 70, 70);
+  background-color: grey;
+}
